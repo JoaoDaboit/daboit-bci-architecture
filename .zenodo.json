@@ -1,0 +1,25 @@
+{
+  "title": "DABOIT-BCI-1: Brain-Computer Interface Simulation Suite, Sandboxed DSL, and Real-Time EEG Signal Processing",
+  "upload_type": "software",
+  "description": "<p><strong>DABOIT-BCI-1</strong> is an open-source Python software suite for simulating, visualizing, and testing Brain-Computer Interface (BCI) pipelines and real-time neural signal processing.</p><h3>Key Components</h3><ul><li><strong>3D Cortical &amp; Game Simulation (<code>daboit_bci_game.py</code>):</strong> Multiprocessing desktop simulator separating a 60 FPS interactive control task from a 3,000-point procedural 3D cortical mesh visualizer with in-memory procedural audio synthesis.</li><li><strong>Programmable BCI Sandbox &amp; EEG Bridge (<code>bci_lab.py</code>):</strong> Extensible lab environment supporting an AST-validated custom domain-specific language (DSL) and timeout-guarded Python execution. Includes real-time spectral power extraction (Goertzel algorithm) compatible with OSC/UDP streams (Muse/Mind Monitor), BrainFlow (OpenBCI), and offline CSV recordings.</li><li><strong>Conceptual Hardware Architecture (<code>README.md</code>):</strong> System-level specification outlining thermal segregation, analog hardware safety cutoffs, and bidirectional non-invasive/cortical interface workflows.</li></ul><p><em>Disclaimer: This software is intended strictly for computational simulation, educational exploration, and offline/non-invasive EEG signal processing research. It is not a certified medical device.</em></p>",
+  "creators": [
+    {
+      "name": "Daboit, João",
+      "affiliation": "Independent Researcher, Gaspar, Santa Catarina, Brazil"
+    }
+  ],
+  "keywords": [
+    "Brain-Computer Interface",
+    "BCI",
+    "EEG",
+    "Signal Processing",
+    "Neurotechnology",
+    "Python",
+    "Computational Simulation",
+    "OpenBCI",
+    "Biomedical Engineering"
+  ],
+  "license": "MIT",
+  "language": "eng",
+  "notes": "Includes desktop multiprocessing visualizer (pygame/numpy) and pure-Python EEG spectral processing lab with AST sandboxing."
+}
